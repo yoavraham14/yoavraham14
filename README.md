@@ -10,11 +10,17 @@ Currently working on hands-on DevOps projects as I continue growing toward inter
 
 - Linux
 - Kubernetes
+- AWS (VPC, EC2, IAM, EKS, RDS, S3)
+- GCP (cloud run, VPC, GKE, Compute Engine)
 - OpenShift
 - Ansible
+- Terraform
 - Python
 - Docker
 - GitLab CI/CD
+- GitHub Actions 
 - Helm
 - Bash
 - Splunk
+- Prometheus
+- Grafana
